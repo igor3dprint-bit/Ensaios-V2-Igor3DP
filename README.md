@@ -1,6 +1,10 @@
 # Ensaios V2 Igor3DP
 
-![Conceito](mecanica/referencias/conceito.jpg)
+<p align="center">
+<img src="mecanica/referencias/conceito.jpg" width="220" alt="Conceito">
+<img src="mecanica/referencias/estrutura_real.jpg" width="150" alt="Estrutura real">
+<img src="eletronica/pcb/renders/v3.3_perspectiva.png" width="260" alt="Placa v3.3">
+</p>
 
 Máquina de ensaio de tração (e compressão) de filamento 3D, versão 2. Projeto aberto (CC BY-NC-SA 4.0).
 
