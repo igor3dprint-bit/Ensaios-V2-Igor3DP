@@ -1,6 +1,6 @@
 <table><tr>
-<td align="center"><img src="https://github.com/igor3dprint-bit/Ensaios-V2-Igor3DP/blob/init/mecanica/referencias/conceito.jpg?raw=true" width="220"><br><sub>Conceito</sub></td>
-<td align="center"><img src="https://github.com/igor3dprint-bit/Ensaios-V2-Igor3DP/blob/init/eletronica/pcb/renders/v3.3_perspectiva.png?raw=true" width="260"><br><sub>Placa v3.3</sub></td>
+<td align="center"><img src="mecanica/referencias/conceito.jpg" width="220"><br><sub>Conceito</sub></td>
+<td align="center"><img src="eletronica/pcb/renders/v3.3_perspectiva.png" width="260"><br><sub>Placa v3.3</sub></td>
 </tr></table>
 
 
@@ -17,8 +17,8 @@ Máquina de ensaio de tração (e compressão) de filamento 3D, versão 2. Proje
 
 ## Mapa de pastas
 - `docs/` visão geral, arquitetura, segurança, concepção, motores e drivers
-- `mecanica/` CAD (Sculta, STEP, STL, render)
-- `eletronica/pcb/` placa v3.1 (KiCad, gerador, DRC, arquivos de laser)
+- `mecanica/` fotos de referência (conceito + estrutura real) e datasheets das peças
+- `eletronica/pcb/` placa v3.3 (KiCad, gerador, DRC, arquivos de laser)
 - `firmware/esp32/` código do ESP32
 - `software/pc/` app desktop de leitura; `software/analise/` análise dos ensaios
 - `estudos/` notas de estudo
