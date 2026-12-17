@@ -12,7 +12,7 @@ Máquina de ensaio de tração (e compressão) de filamento 3D, versão 2. Proje
 ## Mapa de pastas
 - `docs/` visão geral, arquitetura, segurança, concepção, motores e drivers
 - `mecanica/` CAD (Sculta, STEP, STL, render)
-- `eletronica/pcb/` placa v3.1 (KiCad, gerador, DRC, arquivos de laser)
+- `eletronica/pcb/` placa v3.3 (KiCad, gerador, DRC, arquivos de laser)
 - `firmware/esp32/` código do ESP32
 - `software/pc/` app desktop de leitura; `software/analise/` análise dos ensaios
 - `estudos/` notas de estudo
