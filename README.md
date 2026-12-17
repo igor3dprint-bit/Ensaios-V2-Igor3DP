@@ -1,4 +1,7 @@
-<img width="270" height="360" alt="WhatsApp Image 2026-12-17 at 14 36 31" src="https://github.com/user-attachments/assets/ac2ed03c-6354-4978-85c8-a6f832bb22c8" />
+<table><tr>
+<td align="center"><img src="https://github.com/igor3dprint-bit/Ensaios-V2-Igor3DP/blob/init/mecanica/referencias/conceito.jpg?raw=true" width="220"><br><sub>Conceito</sub></td>
+<td align="center"><img src="https://github.com/igor3dprint-bit/Ensaios-V2-Igor3DP/blob/init/eletronica/pcb/renders/v3.3_perspectiva.png?raw=true" width="260"><br><sub>Placa v3.3</sub></td>
+</tr></table>
 
 
 # Ensaios V2 Igor3DP
