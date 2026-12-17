@@ -1,7 +1,7 @@
 # Firmware ESP32 (ESP32 + FluidNC/GRBL)
 STEP/DIR/EN ativos em nível baixo (ânodo comum nos DM556): sinais invertidos.
 
-Mapa de pinos (de eletronica/pcb/gen_v3_1.py):
+Mapa de pinos (de eletronica/pcb/gen_v3_3.py):
 | Função | GPIO |
 |---|---|
 | STEP1/DIR1/EN1 | 25 / 26 / 27 |

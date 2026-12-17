@@ -1,8 +1,8 @@
-# v3.1: PNG 1000 DPI a partir dos SVG de laser\v3.1 (placa 81 x 62 mm). Mesmo metodo do png.ps1.
+# v3.3: PNG 1000 DPI a partir dos SVG de laser\v3.3 (placa 82 x 62 mm). Mesmo metodo do png.ps1.
 Add-Type -AssemblyName System.Drawing
 $edge = 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
-$dir = Join-Path $PSScriptRoot 'laser\v3.1'
-$pw = [int](80.9752 / 25.4 * 1000); $ph = [int](61.976 / 25.4 * 1000)
+$dir = Join-Path $PSScriptRoot 'laser\v3.3'
+$pw = [int](81.9912 / 25.4 * 1000); $ph = [int](61.976 / 25.4 * 1000)
 $jobs = @(
   @{svg='1 - COBRE BAIXO (espelhado, negativo).svg'; png='PNG 1 - COBRE BAIXO - USAR ESTE (espelhado).png'},
   @{svg='2 - COBRE CIMA (normal, negativo).svg';     png='PNG 2 - COBRE CIMA - USAR ESTE (normal).png'},

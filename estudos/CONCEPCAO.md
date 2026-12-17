@@ -33,7 +33,7 @@ Base técnica: nota do vault [[13 - Projeto Máquina Universal (Tração + Compr
 ## 5. Base / tampa
 - Tampa única, laranja e preto, 4 pés TPU virados para dentro.
 - 2 pinos-guia + 2 travas rápidas (fecho de mala) prendem o corpo em pé.
-- Eletrônica: placa ESP32 v2.2 (`Desktop\Placa ESP32 Tracao`), 2x DM556, fonte 24 V 10 A.
+- Eletrônica: placa ESP32 v3.3 (dupla face, 82x62) (`Desktop\Placa ESP32 Tracao`), 2x DM556, fonte 24 V 10 A.
 
 ## 6. Cabos
 - Fios com folga de trabalho, passando por 1 furo na carcaça.
