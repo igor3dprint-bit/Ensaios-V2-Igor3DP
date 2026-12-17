@@ -1,4 +1,6 @@
-<img width="180" height="320" alt="WhatsApp Image 2026-12-17 at 14 36 31" src="https://github.com/user-attachments/assets/ac2ed03c-6354-4978-85c8-a6f832bb22c8" />
+<img width="270" height="360" alt="WhatsApp Image 2026-12-17 at 14 36 31" src="https://github.com/user-attachments/assets/ac2ed03c-6354-4978-85c8-a6f832bb22c8" />
+
+
 # Ensaios V2 Igor3DP
 
 Máquina de ensaio de tração (e compressão) de filamento 3D, versão 2. Projeto aberto (CC BY-NC-SA 4.0).
