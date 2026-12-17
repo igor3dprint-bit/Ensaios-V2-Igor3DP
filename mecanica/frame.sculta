@@ -1,0 +1,28 @@
+units("mm")
+# Z0 = table. Case 0..56, frame 56..456 (400 outer). Axis line of screws/load at y=-35.
+YS = -35
+XS = 75
+alu = (0.08,0.08,0.09)
+case_body = box(290,180,56) | move(0,-20,28) | mat("case", color=(0.05,0.05,0.05), roughness=0.6)
+corners = box(24,24,58) | bevel(vertical,4) | move(0,0,29) | move(133,78,0) | mirror(x) | mirror(y) | move(0,-20,0) | mat("orange", color=(0.95,0.35,0.03))
+col_l = box(20,20,400) | move(-115,0,256) | cut(cyl(2.75,410), at=(-115,0,256)) | mat("alu", color=alu, metallic=0.6, roughness=0.4)
+col_r = box(20,20,400) | move(115,0,256) | cut(cyl(2.75,410), at=(115,0,256)) | mat("alu", color=alu, metallic=0.6, roughness=0.4)
+beam_bot = box(210,20,20) | move(0,0,66) | mat("alu", color=alu, metallic=0.6, roughness=0.4)
+beam_top1 = box(210,20,20) | move(0,0,420) | mat("alu", color=alu, metallic=0.6, roughness=0.4)
+beam_top2 = box(210,20,20) | move(0,0,446) | mat("alu", color=alu, metallic=0.6, roughness=0.4)
+plate_top = box(210,80,6) | move(0,-30,433) | mat("steel", color=(0.6,0.62,0.65), metallic=0.9, roughness=0.3)
+plate_bot = box(210,80,6) | move(0,-30,79) | mat("steel", color=(0.6,0.62,0.65), metallic=0.9, roughness=0.3)
+plate_bk = box(210,80,6) | move(0,-30,130) | mat("steel", color=(0.6,0.62,0.65), metallic=0.9, roughness=0.3)
+motors = box(56,56,76) | bevel(vertical,4) | move(0,0,38) | move(XS,YS,0) | mirror(x) | mat("motor", color=(0.1,0.1,0.1), metallic=0.5)
+couplings = cyl(15,40) | move(0,0,102) | move(XS,YS,0) | mirror(x) | mat("orange", color=(0.95,0.35,0.03))
+bk12 = box(60,25,43) | move(0,0,154.5) | move(XS,YS,0) | mirror(x) | mat("orange", color=(0.95,0.35,0.03))
+bf12 = box(60,20,43) | move(0,0,408.5) | move(XS,YS,0) | mirror(x) | mat("orange", color=(0.95,0.35,0.03))
+screws = cyl(8,334) | move(0,0,269) | move(XS,YS,0) | mirror(x) | mat("screw", color=(0.75,0.75,0.78), metallic=1, roughness=0.25)
+rods = cyl(6,348) | move(0,0,256) | move(35,-60,0) | mirror(x) | mat("screw", color=(0.75,0.75,0.78), metallic=1, roughness=0.25)
+# crosshead at lowest position: bottom 211, top 231
+crosshead = box(206,80,20) | move(0,-35,221) | cut(cyl(14.5,30), at=[(-XS,YS,221),(XS,YS,221)]) | cut(cyl(6.5,30), at=[(-35,-60,221),(35,-60,221)]) | mat("orange", color=(0.95,0.35,0.03))
+nuts = cyl(24,10) | move(0,0,236) | add(cyl(14,32), at=(0,0,215)) | move(XS,YS,0) | mirror(x) | mat("nut", color=(0.3,0.3,0.32), metallic=0.9)
+lm12 = cyl(10.5,30) | move(0,0,246) | move(35,-60,0) | mirror(x) | mat("nut", color=(0.3,0.3,0.32), metallic=0.9)
+loadcell = box(50,20,60) | move(0,YS,400) | cut(box(30,22,24), at=(0,YS,400)) | mat("cell", color=(0.7,0.72,0.75), metallic=0.8)
+clevis_up = box(30,20,30) | move(0,YS,355) | cut(box(10,22,22), at=(0,YS,348)) | mat("steel", color=(0.6,0.62,0.65), metallic=0.9, roughness=0.3)
+clevis_dn = box(30,20,30) | move(0,YS,246) | cut(box(10,22,22), at=(0,YS,253)) | mat("steel", color=(0.6,0.62,0.65), metallic=0.9, roughness=0.3)
